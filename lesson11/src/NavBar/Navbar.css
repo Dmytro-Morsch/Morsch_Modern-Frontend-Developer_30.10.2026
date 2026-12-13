@@ -1,0 +1,9 @@
+.navbar {
+  ul {
+    font-size: 2rem;
+
+    li {
+      padding: 1rem 0;
+    }
+  }
+}

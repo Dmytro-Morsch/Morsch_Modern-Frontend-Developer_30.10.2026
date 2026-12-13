@@ -1,0 +1,16 @@
+.central-container {
+  display: flex;
+  column-gap: 2rem;
+
+  .greet {
+    h1 {
+      font-size: 4rem;
+      text-align: center;
+    }
+
+    p {
+      font-size: 1.6rem;
+      line-height: 1.3;
+    }
+  }
+}
